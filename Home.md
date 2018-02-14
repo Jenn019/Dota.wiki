@@ -1,1 +1,1 @@
-# Bienvenido al wiki Dota !
+# Bienvenido - wiki Dota !
